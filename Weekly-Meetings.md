@@ -1,8 +1,9 @@
 # Weekly 1 (18/07/25)
 
-1. What did you do last week?  
-2. What will you do next week?  
-3. Were there any blockers that affected your progress?
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
 
 <details>
 <summary>Samuel Herrera Hoyos</summary>
@@ -42,9 +43,10 @@
 
 
 # Weekly 2 (25/07/25)
-1. What did you do last week?  
-2. What will you do next week?  
-3. Were there any blockers that affected your progress?
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
 
 <details>
 <summary>Samuel Herrera Hoyos</summary>
