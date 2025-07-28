@@ -1,1 +1,3 @@
 # Product Vision Board
+
+🔗 [Click here to view the Product Vision Board on Miro](https://miro.com/welcomeonboard/V2N6NW9TZnoxaWVVM1JOallxZ21pTnRxNGdHb2prZGw4UUtOSHJZTnNTTDRISy9aWjdJMm1OQThhVFdvcXk3ejZWdEFjUmpmbVRacURFQzVJcjlYOURsUnNJcFgyWHJWTGdZU0FFSm9DaU1CTXdXNG11NHRuTHdKMHY0MWwvQk1hWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=903779714597)
