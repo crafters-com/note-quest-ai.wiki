@@ -1,4 +1,4 @@
-# Weekly 1 (18/07/25)
+# Weekly 1 (17/07/25)
 
 1. **What did you do last week?**
 2. **What will you do next week?**
@@ -42,7 +42,7 @@
 </details>
 
 
-# Weekly 2 (25/07/25)
+# Weekly 2 (24/07/25)
 1. **What did you do last week?**
 2. **What will you do next week?**
 3. **Were there any blockers that affected your progress?**
@@ -60,18 +60,18 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. I worked on reviewing and creating user stories. I also provided most of the technical input used to build the product vision board.
+2. I’ll focus on defining the functional requirements for the backend and the planned AI features, staying aligned with the user stories we’ve created.
+3. A small blocker was having too many ideas at first — we had to filter and discard some to keep the project focused and feasible.
 
 </details>
 
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. I worked on reviewing and creating user stories. I also provided most of the technical input used to build the product vision board.
+2. I’ll focus on defining the functional requirements for the backend and the planned AI features, staying aligned with the user stories we’ve created.
+3. A small blocker was having too many ideas at first — we had to filter and discard some to keep the project focused and feasible. 
 
 </details>
 
