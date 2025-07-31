@@ -60,9 +60,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1. I worked on reviewing and creating user stories. I also provided most of the technical input used to build the product vision board.
-2. I’ll focus on defining the functional requirements for the backend and the planned AI features, staying aligned with the user stories we’ve created.
-3. A small blocker was having too many ideas at first — we had to filter and discard some to keep the project focused and feasible.
+1. I created a hand-drawn sketch of the page and organized the user stories and functional requirements in GitHub.
+2. I will design the final version of the app in Figma, start the development process, and complete the functional requirements.
+3. Yes, I had multiple tasks from other subjects that limited my available time.
 
 </details>
 
