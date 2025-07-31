@@ -78,9 +78,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. I contributed to the creation of the product vision board and helped shape the core idea of the project, ensuring that our concept was clear and aligned with the team’s goals.
+2. I will continue working on the project’s design and focus on developing the front-end side of the application.
+3. Yes, a blocker I faced was adapting to new technologies that I’m not very familiar with — I usually prefer working with frameworks like Spring Boot.
 
 </details>
 
