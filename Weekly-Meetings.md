@@ -94,9 +94,10 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2.
-3. 
+1. This week, together with my teammates, we chose the color palette that we’ll use in the application. Additionally, the Django tutorial from class helped me learn the basics of this framework, which we will use to develop our app.
+2. The next step is to finish defining the requirements our app will have, as well as complete Deliverable 1.
+3. There were no major problems this week. The only challenge was properly dividing the requirements using the MoSCoW method.
+
 
 </details>
 
