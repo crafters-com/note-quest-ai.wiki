@@ -121,8 +121,8 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1. 
-2.
+1.Last week, I related the workshop we saw in class to our project and started working on the first project deliverable.
+2.Next week, I will continue working on the first deliverable of the project, since it provides the foundation we all need to have the same base moving forward.
 3.
 
 </details>
