@@ -85,7 +85,7 @@
 </details>
 
 
-# Weekly 3 (07/09/25)
+# Weekly 3 (07/08/25)
 1. **What did you do last week?**
 2. **What will you do next week?**
 3. **Were there any blockers that affected your progress?**
