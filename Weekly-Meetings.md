@@ -104,9 +104,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2. 
-3.
+1. This week, I created new issues for the note-quest-ai repository and helped choose the color palette for the application.
+2. Next week, I will start designing the mockup in Figma to visualize how the page will look once developed.
+3. The challenge I faced was analyzing the issues and identifying their types—for example, whether they were user stories, functional requirements, or something else.
 
 </details>
 
