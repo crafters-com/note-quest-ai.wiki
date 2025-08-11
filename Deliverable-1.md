@@ -1,6 +1,6 @@
 # 1. Introduction
 The Introduction section provides an overview of the Requirements Specifications and the scope of the system. The introduction section is divided into subsections. A general introduction should not be provided, only subsections should be developed. Use información from the product vision board.
-1.1. Product perspective
+## 1.1. Product perspective
 Define the system's relationship to other related products. If the product is an element of a larger system, then relate the requirements of that larger system to the functionality of the product covered by the SRS.
 
 If the product is an element of a larger system, then identify the interfaces between the product covered by the SRS and the larger system of which the product is an element. A block diagram showing the major elements of the larger system, interconnections, and external interfaces can be helpful. Describe how the software operates within the following constraints: 
