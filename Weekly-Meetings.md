@@ -113,9 +113,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1. 
-2.
-3.
+1. This week, together with my teammates, we chose the color palette that we’ll use in the application. I also explored tools and technologies that could be useful for the project.
+2. The next step is to finish defining the requirements our app will have, complete Deliverable 1, and start working on some backend tasks for the project.
+3. Personally, I was very busy with other academic and personal projects, so I couldn’t dedicate as much time as I would have liked.
 
 </details>
 
