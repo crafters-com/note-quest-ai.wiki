@@ -116,10 +116,61 @@ The product is designed for **students aged 14–24** (high school, pre-universi
 # 2. References
 
 The SRS should contain additional supporting information including:
- a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys; 
-b) Supporting or background information that can help the readers of the SRS; 
-c) A description of the problems to be solved by the software; 
-d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements.
+
+**a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys;**
+
+* **Ejemplo de Formato de Entrada (API Request):** Estructura JSON para la creación de una nota nueva.
+    ```json
+    {
+      "userId": "12345-ABC",
+      "title": "Resumen Capítulo 4 - IA",
+      "content": "La IA generativa se basa en modelos de transformadores para predecir la siguiente palabra en una secuencia..."
+    }
+    ```
+* **Ejemplo de Formato de Salida (API Response):** Respuesta JSON tras una autenticación exitosa.
+    ```json
+    {
+      "status": "success",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+      "user": {
+        "id": "12345-ABC",
+        "name": "Ana García",
+        "score": 1250
+      }
+    }
+    ```
+* **Resultados de Encuestas a Usuarios:** Un resumen de los hallazgos clave de la investigación de mercado. "Una encuesta realizada a 50 estudiantes universitarios en Medellín (julio de 2025) reveló que el 85% considera que la 'generación automática de cuestionarios' es una herramienta de alto valor para la preparación de exámenes".
+
+**b) Supporting or background information that can help the readers of the SRS;**
+
+* **Contexto del Negocio:** Este proyecto, `note-quest-ai`, es la iniciativa estratégica principal de la compañía para entrar en el mercado EdTech de Latinoamérica. El objetivo es lograr 10,000 usuarios activos en los primeros 12 meses tras el lanzamiento, previsto para el Q2 de 2026.
+* **Glosario de Términos:**
+    * **Tiempo de Estudio Activo:** Tiempo medido en que el usuario interactúa con una nota (escribiendo o haciendo scroll), excluyendo periodos de inactividad de más de 10 minutos.
+    * **Gamificación:** Uso de mecánicas de juego (puntos, logros, niveles) para incrementar la motivación intrínseca y la retención del usuario en la plataforma.
+* **Asunciones y Dependencias:**
+    * **Asunción:** Se asume que los usuarios tendrán una conexión a internet estable y de banda ancha, necesaria para el correcto funcionamiento de las características de IA.
+    * **Dependencia:** El rendimiento y costo de la funcionalidad de enriquecimiento de notas dependen de la disponibilidad y políticas de precios de la API de OpenAI (modelo GPT-4o o superior).
+
+**c) A description of the problems to be solved by the software;**
+
+* **Declaración del Problema:** Los estudiantes universitarios en Colombia y Latinoamérica frecuentemente utilizan un conjunto de herramientas digitales fragmentadas para sus estudios (ej. un procesador de texto para notas, aplicaciones móviles para tarjetas de memoria, y métodos manuales para autoevaluarse). Este ecosistema desconectado resulta en una pérdida de tiempo significativa, dificulta la consolidación del conocimiento y no proporciona métricas tangibles sobre el esfuerzo o la efectividad del estudio. `note-quest-ai` busca unificar estas actividades en una sola plataforma inteligente.
+* **User Persona Principal:**
+    * **Nombre:** Santiago "Santi" Restrepo.
+    * **Perfil:** Estudiante de 3er semestre de Ingeniería de Sistemas en la Universidad EAFIT.
+    * **Problema:** Santi se siente abrumado por la cantidad de material técnico que debe aprender. Pasa horas creando resúmenes y cuestionarios a mano, un proceso que siente ineficiente. Desea una forma de transformar rápidamente sus apuntes de clase en herramientas de estudio activas para poder "hackear" su proceso de aprendizaje y medir su progreso.
+
+**d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements.**
+
+* **Instrucciones de Seguridad y Empaquetado:**
+    1.  La aplicación de backend deberá ser empaquetada como una imagen de Docker multi-arquitectura (amd64/arm64) y distribuida a través del registro privado de la compañía en AWS Elastic Container Registry (ECR).
+    2.  Todas las credenciales, llaves de API y secretos de configuración **no deben** estar en el código fuente. Serán gestionados a través de AWS Secrets Manager e inyectados en el entorno de ejecución.
+* **Carga Inicial de Datos (Database Seeding):**
+    * En el primer despliegue en un entorno nuevo, se deberá ejecutar un script de "seeding" que popule la base de datos con información inicial indispensable, incluyendo: (1) los tipos de preguntas por defecto ("Opción Múltiple", "Verdadero / Falso") y (2) la tabla de niveles y puntos para el sistema de gamificación.
+
+***
+The SRS should explicitly state whether or not these information items are to be considered part of the requirements.
+
+> **Declaración de Relevancia:** La información contenida en esta sección #2 se proporciona únicamente como material de apoyo y contexto. No debe considerarse parte de los requisitos formales y obligatorios del sistema, a menos que se haga referencia explícita a ella en las secciones 3 (Requisitos Funcionales) o 4 (Requisitos No Funcionales) de este documento.
 
 # 3. Specific requirements
 Each requirement shall possess the following characteristics:
