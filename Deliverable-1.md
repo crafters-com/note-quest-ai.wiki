@@ -24,8 +24,16 @@ The product will provide a digital platform for creating, organizing, and enhanc
 - **Authenticate securely** with a login system and user-specific dashboards.
 
 These core functions aim to help students organize their learning materials, practice effectively, and stay motivated through interactive and personalized study experiences.
+
 ## 1.3. User characteristics
-Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise. 
+The product is designed for **students aged 14–24** (high school, pre-university, and university), who are **digital natives** with regular access to mobile and desktop devices.
+
+- **Educational Level:** Secondary and higher education students managing academic content.
+- **Technical Expertise:** Comfortable with common digital tools, file uploads, and text editing.
+- **Experience:** Familiar with online study resources and gamified learning platforms.
+- **Accessibility:** Should include features like screen reader support, adjustable fonts, and high-contrast modes.
+- **Usability:** Simple, intuitive interface optimized for mobile and desktop, with quick navigation and engaging elements to maintain motivation.
+
 
 ## 1.4. Limitations
 Provide a general description of any other items that will limit the supplier's options, including: 
