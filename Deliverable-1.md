@@ -36,7 +36,6 @@ NoteQuest-AI is a standalone web-based application designed to assist students i
 
 #### g) Operations
 - Operates 24/7 with scheduled maintenance and updates.
-- Updates are planned to minimize user impact.
 - Automatically adapts to the user's time zone.
 
 #### h) Site Adaptation Requirements
