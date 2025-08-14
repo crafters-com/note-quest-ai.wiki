@@ -13,8 +13,17 @@ g) Operations;
 h) Site adaptation requirements.
 
 ## 1.2. Product functions
-Describe briefly the functionalities that the product will have. 
+The product will provide a digital platform for creating, organizing, and enhancing study notes through AI-powered tools and gamification. Users will be able to:
 
+- **Create, edit, save, and delete notes** using a built-in text editor.
+- **Upload and manage files** (.txt, .pdf, .jpg, .png) with validation and secure storage.
+- **Process notes and files with AI** to generate summaries, key concepts, and tags.
+- **Generate quizzes** from selected notes or uploaded files, with customizable question types and counts.
+- **Track academic progress** through quiz scores, detailed feedback, and performance summaries.
+- **Use a study timer** that starts, pauses, and resumes automatically based on user activity.
+- **Authenticate securely** with a login system and user-specific dashboards.
+
+These core functions aim to help students organize their learning materials, practice effectively, and stay motivated through interactive and personalized study experiences.
 ## 1.3. User characteristics
 Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise. 
 
