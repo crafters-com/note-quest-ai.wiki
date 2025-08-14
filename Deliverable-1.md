@@ -70,46 +70,46 @@ The product is designed for **students aged 14–24** (high school, pre-universi
 ## 1.4. Limitations
 ## System Constraints and Considerations
 
-### a) Regulatory Policies
+#### a) Regulatory Policies
 - Compliance with the **Habeas Data Law** and other Colombian regulations on personal data protection.
 - Not applicable to regulated environments such as the health or financial sectors.
 
-### b) Hardware Limitations
+#### b) Hardware Limitations
 - Requires a stable internet connection.
 - Works on devices with at least **1 GB of RAM** and an updated web browser.
 
-### c) Interfaces to Other Applications
+#### c) Interfaces to Other Applications
 - Integrations limited to previously defined external services such as OCR.
 - Future integrations planned with educational platforms (LMS).
 
-### d) Parallel Operation
+#### d) Parallel Operation
 - Supports simultaneous use by multiple users.
 - Very high numbers of concurrent connections may slow down the system.
 
-### e) Audit Functions
+#### e) Audit Functions
 - Includes basic user activity logging.
 - No advanced auditing module implemented.
 
-### f) Control Functions
+#### f) Control Functions
 - Access control via **username and password authentication**, managed by the backend.
 
-### g) Signal Handshake Protocols
+#### g) Signal Handshake Protocols
 - All communication via **HTTPS**.
 - No other signal handshake protocols are used.
 
-### h) Quality Requirements
+#### h) Quality Requirements
 - Goal: operate 24/7 with high uptime.
 - Availability dependent on hosting service performance.
 
-### i) Criticality of the Application
+#### i) Criticality of the Application
 - Intended for **academic use**.
 - Not critical for security or emergency operations.
 
-### j) Safety and Security Considerations
+#### j) Safety and Security Considerations
 - Passwords stored using encryption.
 - Basic protection against common attacks (CSRF, XSS, SQL injection).
 
-### k) Physical/Mental Considerations
+#### k) Physical/Mental Considerations
 - Target audience: students aged **14 to 24** with basic computer literacy.
 - Not fully adapted for people with disabilities, but follows basic accessibility principles.
 
