@@ -117,58 +117,58 @@ The product is designed for **students aged 14–24** (high school, pre-universi
 
 **a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys;**
 
-* **Ejemplo de Formato de Entrada (API Request):** Estructura JSON para la creación de una nota nueva.
+* **Example Input Format (API Request):** JSON structure for creating a new note.
     ```json
     {
       "userId": "12345-ABC",
-      "title": "Resumen Capítulo 4 - IA",
-      "content": "La IA generativa se basa en modelos de transformadores para predecir la siguiente palabra en una secuencia..."
+      "title": "Chapter 4 Summary - AI",
+      "content": "Generative AI is based on transformer models to predict the next word in a sequence..."
     }
     ```
-* **Ejemplo de Formato de Salida (API Response):** Respuesta JSON tras una autenticación exitosa.
+* **Example Output Format (API Response):** JSON response after a successful authentication.
     ```json
     {
       "status": "success",
       "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
       "user": {
         "id": "12345-ABC",
-        "name": "Ana García",
+        "name": "Ana Garcia",
         "score": 1250
       }
     }
     ```
-* **Resultados de Encuestas a Usuarios:** Un resumen de los hallazgos clave de la investigación de mercado. "Una encuesta realizada a 50 estudiantes universitarios en Medellín (julio de 2025) reveló que el 85% considera que la 'generación automática de cuestionarios' es una herramienta de alto valor para la preparación de exámenes".
+* **User Survey Results:** A summary of key findings from market research. "A survey of 50 university students in Medellin (July 2025) revealed that 85% consider 'automatic quiz generation' a high-value feature for exam preparation."
 
 **b) Supporting or background information that can help the readers of the SRS;**
 
-* **Contexto del Negocio:** Este proyecto, `note-quest-ai`, es la iniciativa estratégica principal de la compañía para entrar en el mercado EdTech de Latinoamérica. El objetivo es lograr 10,000 usuarios activos en los primeros 12 meses tras el lanzamiento, previsto para el Q2 de 2026.
-* **Glosario de Términos:**
-    * **Tiempo de Estudio Activo:** Tiempo medido en que el usuario interactúa con una nota (escribiendo o haciendo scroll), excluyendo periodos de inactividad de más de 10 minutos.
-    * **Gamificación:** Uso de mecánicas de juego (puntos, logros, niveles) para incrementar la motivación intrínseca y la retención del usuario en la plataforma.
-* **Asunciones y Dependencias:**
-    * **Asunción:** Se asume que los usuarios tendrán una conexión a internet estable y de banda ancha, necesaria para el correcto funcionamiento de las características de IA.
-    * **Dependencia:** El rendimiento y costo de la funcionalidad de enriquecimiento de notas dependen de la disponibilidad y políticas de precios de la API de OpenAI (modelo GPT-4o o superior).
+* **Business Context:** This project, `note-quest-ai`, is the company's main strategic initiative to enter the Latin American EdTech market. The objective is to achieve 10,000 active users within the first 12 months after the launch, planned for Q2 2026.
+* **Glossary of Terms:**
+    * **Active Study Time:** Measured time during which a user interacts with a note (typing or scrolling), excluding periods of inactivity exceeding 10 minutes.
+    * **Gamification:** The use of game mechanics (points, achievements, levels) to increase intrinsic motivation and user retention on the platform.
+* **Assumptions and Dependencies:**
+    * **Assumption:** It is assumed that users will have a stable, broadband internet connection, which is necessary for the proper functioning of the AI features.
+    * **Dependency:** The performance and cost of the note enrichment functionality depend on the availability and pricing policies of the OpenAI API (GPT-4o model or higher).
 
 **c) A description of the problems to be solved by the software;**
 
-* **Declaración del Problema:** Los estudiantes universitarios en Colombia y Latinoamérica frecuentemente utilizan un conjunto de herramientas digitales fragmentadas para sus estudios (ej. un procesador de texto para notas, aplicaciones móviles para tarjetas de memoria, y métodos manuales para autoevaluarse). Este ecosistema desconectado resulta en una pérdida de tiempo significativa, dificulta la consolidación del conocimiento y no proporciona métricas tangibles sobre el esfuerzo o la efectividad del estudio. `note-quest-ai` busca unificar estas actividades en una sola plataforma inteligente.
-* **User Persona Principal:**
-    * **Nombre:** Santiago "Santi" Restrepo.
-    * **Perfil:** Estudiante de 3er semestre de Ingeniería de Sistemas en la Universidad EAFIT.
-    * **Problema:** Santi se siente abrumado por la cantidad de material técnico que debe aprender. Pasa horas creando resúmenes y cuestionarios a mano, un proceso que siente ineficiente. Desea una forma de transformar rápidamente sus apuntes de clase en herramientas de estudio activas para poder "hackear" su proceso de aprendizaje y medir su progreso.
+* **Problem Statement:** University students in Colombia and Latin America frequently use a fragmented set of digital tools for their studies (e.g., a word processor for notes, mobile apps for flashcards, and manual methods for self-assessment). This disconnected ecosystem results in significant time loss, hinders knowledge consolidation, and fails to provide tangible metrics on study effort or effectiveness. `note-quest-ai` aims to unify these activities into a single, intelligent platform.
+* **Primary User Persona:**
+    * **Name:** Santiago "Santi" Restrepo.
+    * **Profile:** 3rd-semester Systems Engineering student at EAFIT University.
+    * **Problem:** Santi feels overwhelmed by the amount of technical material he must learn. He spends hours creating summaries and quizzes by hand, a process he finds inefficient. He wants a way to quickly transform his class notes into active study tools to "hack" his learning process and measure his progress.
 
 **d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements.**
 
-* **Instrucciones de Seguridad y Empaquetado:**
-    1.  La aplicación de backend deberá ser empaquetada como una imagen de Docker multi-arquitectura (amd64/arm64) y distribuida a través del registro privado de la compañía en AWS Elastic Container Registry (ECR).
-    2.  Todas las credenciales, llaves de API y secretos de configuración **no deben** estar en el código fuente. Serán gestionados a través de AWS Secrets Manager e inyectados en el entorno de ejecución.
-* **Carga Inicial de Datos (Database Seeding):**
-    * En el primer despliegue en un entorno nuevo, se deberá ejecutar un script de "seeding" que popule la base de datos con información inicial indispensable, incluyendo: (1) los tipos de preguntas por defecto ("Opción Múltiple", "Verdadero / Falso") y (2) la tabla de niveles y puntos para el sistema de gamificación.
+* **Security and Packaging Instructions:**
+    1.  The backend application must be packaged as a multi-architecture (amd64/arm64) Docker image and distributed via the company's private registry on AWS Elastic Container Registry (ECR).
+    2.  All credentials, API keys, and configuration secrets **must not** be hardcoded in the source code. They will be managed via AWS Secrets Manager and injected into the runtime environment.
+* **Initial Data Loading (Database Seeding):**
+    * On the first deployment to a new environment, a "seeding" script must be executed to populate the database with essential initial data, including: (1) default question types for quizzes ("Multiple Choice," "True / False") and (2) the initial levels and points table for the gamification system.
 
 ***
 The SRS should explicitly state whether or not these information items are to be considered part of the requirements.
 
-> **Declaración de Relevancia:** La información contenida en esta sección #2 se proporciona únicamente como material de apoyo y contexto. No debe considerarse parte de los requisitos formales y obligatorios del sistema, a menos que se haga referencia explícita a ella en las secciones 3 (Requisitos Funcionales) o 4 (Requisitos No Funcionales) de este documento.
+> **Relevance Statement:** The information contained in this section #2 is provided for support and context only. It should not be considered part of the formal, mandatory requirements of the system unless explicitly referenced in sections 3 (Functional Requirements) or 4 (Non-Functional Requirements) of this document.
 
 # 3. Specific requirements
 Each requirement shall possess the following characteristics:
