@@ -154,90 +154,90 @@ Develop the following subsections.
 
 ## 3.1. Functions
 
-FR-01:
+FR1:
 THE System SHALL PROVIDE AN editor WITH THE ABILITY TO create new note content.
 
-FR-02:
+FR2:
 THE System SHALL PROVIDE THE user WITH THE ABILITY TO modify THE content of existing notes.
 
-FR-03:
+FR3:
 THE System SHALL PROVIDE A button WITH THE ABILITY TO save THE current note.
 
-FR-04:
+FR4:
 THE System SHALL PROVIDE AN option WITH THE ABILITY TO delete existing notes.
 
-FR-05:
+FR5:
 THE System SHALL BE ABLE TO save a note IF AND ONLY IF THE content IS plain text.
 
-FR-06:
+FR6:
 THE System SHALL PROVIDE THE user WITH THE ABILITY TO upload files WITH THE formats: .txt, .pdf, .jpg, AND .png.
 
-FR-07:
+FR7:
 THE System SHALL validate an uploaded file IF AND ONLY IF THE file format IS one of the supported types (.txt, .pdf, .jpg, .png) AND THE file size is less than or equal to 10 MB.
 
-FR-08:
+FR8:
 THE System SHALL BE ABLE TO store ALL THE uploaded files TOWARDS a container associated WITH THE user's ID.
 
-FR-09:
+FR9:
 WHILE a user is viewing a specific note, THE System SHALL PROVIDE a list of ALL THE files attached to it, SHOWING THE name AND type for EACH file.
 
-FR-10:
+FR10:
 AFTER a file has been successfully uploaded to a note, THE System SHALL display a "Process with AI" button.
 
-FR-11:
+FR11:
 IF the user clicks the "Process with AI" button, THEN THE System SHALL initiate the analysis of the attached file's content.
 
-FR-12:
+FR12:
 THE System SHALL BE ABLE TO process a file's content TO generate a summary. THE generated summary SHALL contain a minimum of 3 sentences AND SHALL be appended to the end of the current note content.
 
-FR-13:
+FR13:
 THE System SHOULD BE ABLE TO analyze a file's content TO generate tags based on its key concepts. THE System SHALL generate a minimum of 3 tags.
 
-FR-14:
+FR14:
 THE System SHALL PROVIDE THE user WITH THE ABILITY TO select one or more existing notes OR upload local files (.txt, .pdf, .docx) as the source for quiz generation.
-FR-15:
+FR15:
 BEFORE generating a quiz, THE System SHALL PROVIDE a configuration interface.
 
-FR-16:
+FR16:
 WITHIN the configuration interface, THE System SHALL PROVIDE THE user WITH THE ABILITY TO select the number of questions, FROM 1 TO 5.
 
-FR-17:
+FR17:
 WITHIN the configuration interface, THE System SHALL PROVIDE THE user WITH THE ABILITY TO select THE question type FROM "Multiple Choice" OR "True / False".
 
-FR-18:
+FR18:
 IF a user confirms the source selection AND configuration, THEN THE System SHALL BE ABLE TO process the source content TO generate a set of questions. EACH question SHALL have corresponding answer options AND SHALL contain a single correct answer.
 
-FR-19:
+FR19:
 AFTER a user completes a quiz, THE System SHALL calculate AND display THE final score, expressed as a percentage AND as a ratio (X/Y).
 
-FR-20:
+FR20:
 AFTER a user completes a quiz, THE System SHALL PROVIDE a summary indicating if EACH question was answered correctly or incorrectly.
 
-FR-21:
+FR21:
 IF a question was answered incorrectly, THEN THE System SHALL display both the user's selected answer AND the correct answer.
 
-FR-22:
+FR22:
 IF a user performs a first interaction (typing or scrolling) within a note's content, THEN THE System SHOULD automatically start a study timer.
 
-FR-23:
+FR23:
 IF the System detects 10 minutes of continuous user inactivity (no typing or scrolling) within a note, THEN THE System SHOULD automatically pause the study timer.
 
-FR-24:
+FR24:
 IF the study timer is paused AND the System detects a new user interaction (typing or scrolling), THEN THE System SHOULD automatically resume the timer.
 
-FR-25:
+FR25:
 IF a user navigates away from OR closes the note page, THEN THE System SHOULD stop the timer AND save the accumulated session time to the user's record.
 
-FR-26:
+FR26:
 THE System SHALL PROVIDE a login interface. This interface SHALL contain an email field, a password field, AND a "Log In" button.
 
-FR-27:
+FR27:
 IF a user submits credentials AND they match a registered user's data, THEN THE System SHALL authenticate the user's session AND redirect them to their personal dashboard.
 
-FR-28:
+FR28:
 IF a user submits credentials AND they do not match any registered user's data, THEN THE System SHALL display a generic error message (e.g., "Invalid email or password").
 
-FR-29:
+FR29:
 THE System SHOULD validate that the provided email has a valid email format BEFORE submission.
 
 ## 3.2. Usability requirements
