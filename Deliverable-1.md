@@ -115,8 +115,6 @@ The product is designed for **students aged 14–24** (high school, pre-universi
 
 # 2. References
 
-The SRS should contain additional supporting information including:
-
 **a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys;**
 
 * **Ejemplo de Formato de Entrada (API Request):** Estructura JSON para la creación de una nota nueva.
