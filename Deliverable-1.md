@@ -3,22 +3,22 @@
 
 NoteQuest-AI is a standalone web-based application designed to assist students in creating, organizing, and enhancing study materials through AI and gamification. It is accessible from any device with internet access and a compatible web browser, and can operate independently without requiring integration into a larger enterprise system.
 
-### a) System Interfaces
+#### a) System Interfaces
 - Compatible with the latest versions of Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari.
 - Operates on Windows, macOS, Linux, iOS, and Android.
 - Communicates exclusively via secure HTTPS protocols.
 
-### b) User Interfaces
+#### b) User Interfaces
 - Modern, responsive, and student-oriented graphical user interface (GUI).
 - Organized by subjects, classes, and quizzes.
 - Quick access to profile, privacy settings, password change, and logout.
 - Designed for both desktop and mobile usability.
 
-### c) Hardware Interfaces
+#### c) Hardware Interfaces
 - No specialized hardware required.
 - Runs on any device (PC, tablet, smartphone) with internet access and a compatible browser.
 
-### d) Software Interfaces
+#### d) Software Interfaces
 - Backend: Django framework with SQLite database for persistence.
 - Frontend: React, HTML, and CSS.
 - Planned integrations:
@@ -26,20 +26,20 @@ NoteQuest-AI is a standalone web-based application designed to assist students i
   - AI service for generating quizzes, summaries, and study resources.
 - File handling supports `.txt`, `.pdf`, `.jpg`, and `.png` formats.
 
-### e) Communications Interfaces
+#### e) Communications Interfaces
 - All client-server communication is encrypted using HTTPS.
 - Real-time responses for file processing and quiz generation.
 
-### f) Memory
+#### f) Memory
 - Estimated storage requirement: 1–2 GB for user data, notes, and uploaded files.
 - Cloud-based storage associated with the user's ID.
 
-### g) Operations
+#### g) Operations
 - Operates 24/7 with scheduled maintenance and updates.
 - Updates are planned to minimize user impact.
 - Automatically adapts to the user's time zone.
 
-### h) Site Adaptation Requirements
+#### h) Site Adaptation Requirements
 - Primary language: Spanish, focused on Colombian users.
 - Complies with local data protection regulations.
 - Can be localized for other Spanish-speaking regions in future releases.
