@@ -241,9 +241,14 @@ FR-29:
 THE System SHOULD validate that the provided email has a valid email format BEFORE submission.
 
 ## 3.2. Usability requirements
-Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.
 
-Each team must define at least 5 usability requirements.
+| Code | Usability Requirement |
+|------|-----------------------|
+| UR-01 | The system **shall** be fully functional in major modern web browsers (Chrome, Firefox, Edge, Safari) without requiring additional extensions or plugins. |
+| UR-02 | The system **shall** provide a clean and consistent interface across all sections, using colors and typography with sufficient contrast to ensure readability. |
+| UR-03 | The system **shall** allow the user to access the most frequently used functions (create note, edit, save, generate quizzes) directly from the main dashboard. |
+| UR-04 | The system **shall** display clear feedback messages (success, error, or warning) within a maximum of **7 seconds** after the user performs an action. |
+| UR-05 | The system **shall** allow the user to customize the arrangement of elements on their main dashboard to suit their study preferences. |
 
 ## 3.3. Logical database requirements
 Specify the logical requirements for any information that is to be placed into a database, including: 
