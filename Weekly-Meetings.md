@@ -128,4 +128,133 @@
 
 </details>
 
+# Weekly 4 (14/08/25)
+
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
+
+<details>
+<summary>Samuel Herrera Hoyos</summary>
+
+1. I made progress on the project’s first deliverable, organized the GitHub repository with my teammates, and completed the requirements prioritization.
+2. Next week, I will work a bit on the project’s frontend, and the plan is to start developing the highest-priority functional requirements.
+3. It was a bit difficult to communicate with my teammates, as there were very few opportunities for us to meet, and the team took a long time to respond to messages. 
+
+</details>
+
+<details>
+<summary>Juan Carlos Muñoz Trejos</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Mateo Villada Higuita</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Paula Andrea Arroyave Acevedo</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+# Weekly  (17/07/25)
+
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
+
+<details>
+<summary>Samuel Herrera Hoyos</summary>
+
+1. 
+2.
+3.   
+
+</details>
+
+<details>
+<summary>Juan Carlos Muñoz Trejos</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Mateo Villada Higuita</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Paula Andrea Arroyave Acevedo</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+
+# Weekly  (17/07/25)
+
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
+
+<details>
+<summary>Samuel Herrera Hoyos</summary>
+
+1. 
+2.
+3.   
+
+</details>
+
+<details>
+<summary>Juan Carlos Muñoz Trejos</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Mateo Villada Higuita</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Paula Andrea Arroyave Acevedo</summary>
+
+1.
+2.
+3. 
+
+</details>
 
