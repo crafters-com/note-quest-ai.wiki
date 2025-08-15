@@ -3,5 +3,7 @@ NoteQuest is an interactive web application designed for high school and college
 
 # Product Vision Board
 
-🔗 [Click here to view the Product Vision Board on Miro](https://miro.com/app/board/uXjVJayD6Rc=/?share_link_id=563571179631)
+[Click here to view the Product Vision Board on Miro](https://miro.com/app/board/uXjVJayD6Rc=/?share_link_id=563571179631)
 
+# Requiriments Prioritization
+[Prioritization of functional requirements](https://github.com/orgs/crafters-com/projects/1)
