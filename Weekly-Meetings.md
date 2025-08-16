@@ -138,9 +138,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2.
-3.   
+1. I started prioritizing the functional requirements using the story points method.
+2. The next step is to organize the GitHub repository and the project wiki.
+3. I didn’t have any problems this week.
 
 </details>
 
