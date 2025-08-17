@@ -82,60 +82,14 @@ In terms of **quality and reliability**, the target is continuous 24/7 availabil
 
 # 2. References
 
-**a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys;**
+This Software Requirements Specification (SRS) is supported by various reference materials that provide context and background for the **NoteQuest-AI** project. These include prior research on educational tools, preliminary studies of student needs, and best practices in the design of learning applications that incorporate artificial intelligence and gamification.
 
-* **Example Input Format (API Request):** JSON structure for creating a new note.
-    ```json
-    {
-      "userId": "12345-ABC",
-      "title": "Chapter 4 Summary - AI",
-      "content": "Generative AI is based on transformer models to predict the next word in a sequence..."
-    }
-    ```
-* **Example Output Format (API Response):** JSON response after a successful authentication.
-    ```json
-    {
-      "status": "success",
-      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
-      "user": {
-        "id": "12345-ABC",
-        "name": "Ana Garcia",
-        "score": 1250
-      }
-    }
-    ```
-* **User Survey Results:** A summary of key findings from market research. "A survey of 50 university students in Medellin (July 2025) revealed that 85% consider 'automatic quiz generation' a high-value feature for exam preparation."
+The document also references the main problem to be addressed: the difficulty students face in organizing and effectively using their notes with traditional study methods. The proposed solution aims to meet this need through an interactive and accessible platform.
 
-**b) Supporting or background information that can help the readers of the SRS;**
+From a technical perspective, examples of input and output formats are considered (e.g., plain text notes, PDF or image files, AI-generated summaries and quizzes), as well as validation mechanisms to ensure information security and consistency.
 
-* **Business Context:** This project, `note-quest-ai`, is the company's main strategic initiative to enter the Latin American EdTech market. The objective is to achieve 10,000 active users within the first 12 months after the launch, planned for Q2 2026.
-* **Glossary of Terms:**
-    * **Active Study Time:** Measured time during which a user interacts with a note (typing or scrolling), excluding periods of inactivity exceeding 10 minutes.
-    * **Gamification:** The use of game mechanics (points, achievements, levels) to increase intrinsic motivation and user retention on the platform.
-* **Assumptions and Dependencies:**
-    * **Assumption:** It is assumed that users will have a stable, broadband internet connection, which is necessary for the proper functioning of the AI features.
-    * **Dependency:** The performance and cost of the note enrichment functionality depend on the availability and pricing policies of the OpenAI API (GPT-4o model or higher).
+Finally, no special packaging, export, or distribution requirements are considered at this initial stage. All information included in this section is intended as **supporting and background material for the reader of the SRS** and is not to be regarded as part of the system’s mandatory requirements.
 
-**c) A description of the problems to be solved by the software;**
-
-* **Problem Statement:** University students in Colombia and Latin America frequently use a fragmented set of digital tools for their studies (e.g., a word processor for notes, mobile apps for flashcards, and manual methods for self-assessment). This disconnected ecosystem results in significant time loss, hinders knowledge consolidation, and fails to provide tangible metrics on study effort or effectiveness. `note-quest-ai` aims to unify these activities into a single, intelligent platform.
-* **Primary User Persona:**
-    * **Name:** Santiago "Santi" Restrepo.
-    * **Profile:** 3rd-semester Systems Engineering student at EAFIT University.
-    * **Problem:** Santi feels overwhelmed by the amount of technical material he must learn. He spends hours creating summaries and quizzes by hand, a process he finds inefficient. He wants a way to quickly transform his class notes into active study tools to "hack" his learning process and measure his progress.
-
-**d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements.**
-
-* **Security and Packaging Instructions:**
-    1.  The backend application must be packaged as a multi-architecture (amd64/arm64) Docker image and distributed via the company's private registry on AWS Elastic Container Registry (ECR).
-    2.  All credentials, API keys, and configuration secrets **must not** be hardcoded in the source code. They will be managed via AWS Secrets Manager and injected into the runtime environment.
-* **Initial Data Loading (Database Seeding):**
-    * On the first deployment to a new environment, a "seeding" script must be executed to populate the database with essential initial data, including: (1) default question types for quizzes ("Multiple Choice," "True / False") and (2) the initial levels and points table for the gamification system.
-
-***
-The SRS should explicitly state whether or not these information items are to be considered part of the requirements.
-
-> **Relevance Statement:** The information contained in this section #2 is provided for support and context only. It should not be considered part of the formal, mandatory requirements of the system unless explicitly referenced in sections 3 (Functional Requirements) or 4 (Non-Functional Requirements) of this document.
 
 # 3. Specific requirements
 
@@ -185,15 +139,15 @@ The SRS should explicitly state whether or not these information items are to be
 | UR-05 | The system **shall** allow the user to customize the arrangement of elements on their main dashboard to suit their study preferences. |
 
 ## 3.3. Logical database requirements
-Specify the logical requirements for any information that is to be placed into a database, including: 
-a) Types of information used by various functions; 
-b) Frequency of use; 
-c) Accessing capabilities; 
-d) Data entities and their relationships; 
-e) Integrity constraints; 
-f) Data retention requirements. 
 
-Each team must define at least 5 logical database requirements.
+| **ID**  | **Requirement**                                                                 |
+|---------|---------------------------------------------------------------------------------|
+| **LDR1** | The database shall store users, notes, uploaded files, AI-generated resources, quiz results, and study sessions. |
+| **LDR2** | Authentication data accessed at login; notes/files used frequently; quiz results after each completion; logs for analytics weekly/monthly. |
+| **LDR3** | Support CRUD operations with role-based access; ensure users can only access their own data; secure queries for analytics. |
+| **LDR4** | Entities and relationships: User–Notes–Files–AI Resources–Quizzes–Results–Study Sessions (1:M). |
+| **LDR5** | Notes must always be linked to a valid user; files must meet validation rules; each quiz must contain at least one valid question. |
+
 
 ## 3.4. Constraints
 A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
