@@ -68,50 +68,17 @@ The product is designed for **students aged 14–24** (high school, pre-universi
 
 
 ## 1.4. Limitations
-## System Constraints and Considerations
+## General Description of Constraints
 
-#### a) Regulatory Policies
-- Compliance with the **Habeas Data Law** and other Colombian regulations on personal data protection.
-- Not applicable to regulated environments such as the health or financial sectors.
+The development and operation of NoteQuest-AI are subject to several constraints that must be considered during design and implementation. The system must comply with applicable **regulatory policies** related to data protection and privacy, ensuring secure handling of students’ personal and academic information. It will not operate in regulated domains such as healthcare or finance.
 
-#### b) Hardware Limitations
-- Requires a stable internet connection.
-- Works on devices with at least **1 GB of RAM** and an updated web browser.
+From a **technical perspective**, the system requires only standard hardware, such as devices with a stable internet connection and at least basic memory capacity, but no specialized equipment. The platform will operate in parallel for multiple users; however, very high concurrency may affect performance. External integrations are limited to predefined services such as OCR for digitizing notes and, in future iterations, possible connections with learning management systems (LMS).
 
-#### c) Interfaces to Other Applications
-- Integrations limited to previously defined external services such as OCR.
-- Future integrations planned with educational platforms (LMS).
+Basic **audit and control functions** will be included, such as user authentication, session management, and activity logging, but no advanced auditing modules are planned at this stage. Communication between client and server will rely solely on **secure HTTPS protocols**, without the use of low-level signal handshake mechanisms.
 
-#### d) Parallel Operation
-- Supports simultaneous use by multiple users.
-- Very high numbers of concurrent connections may slow down the system.
+In terms of **quality and reliability**, the target is continuous 24/7 availability with minimal downtime, though overall uptime will depend on the hosting infrastructure. The application is considered of **moderate criticality**, since it supports academic processes but is not safety- or mission-critical. 
 
-#### e) Audit Functions
-- Includes basic user activity logging.
-- No advanced auditing module implemented.
-
-#### f) Control Functions
-- Access control via **username and password authentication**, managed by the backend.
-
-#### g) Signal Handshake Protocols
-- All communication via **HTTPS**.
-- No other signal handshake protocols are used.
-
-#### h) Quality Requirements
-- Goal: operate 24/7 with high uptime.
-- Availability dependent on hosting service performance.
-
-#### i) Criticality of the Application
-- Intended for **academic use**.
-- Not critical for security or emergency operations.
-
-#### j) Safety and Security Considerations
-- Passwords stored using encryption.
-- Basic protection against common attacks (CSRF, XSS, SQL injection).
-
-#### k) Physical/Mental Considerations
-- Target audience: students aged **14 to 24** with basic computer literacy.
-- Not fully adapted for people with disabilities, but follows basic accessibility principles.
+**Safety and security** considerations include encryption of sensitive data, protection against common web attacks (CSRF, XSS, SQL injection), and strong access controls. Finally, **user considerations** reflect the target group: students aged 14–24 with basic computer literacy. Accessibility principles, such as clear navigation, responsive design, and compatibility with screen readers, will be respected, though advanced disability support may be limited in the initial version.
 
 # 2. References
 
@@ -171,35 +138,6 @@ The SRS should explicitly state whether or not these information items are to be
 > **Relevance Statement:** The information contained in this section #2 is provided for support and context only. It should not be considered part of the formal, mandatory requirements of the system unless explicitly referenced in sections 3 (Functional Requirements) or 4 (Non-Functional Requirements) of this document.
 
 # 3. Specific requirements
-Each requirement shall possess the following characteristics:
-    • Necessary. The requirement defines an essential capability, characteristic, constraint, and/or quality factor. If it is removed or deleted, a deficiency will exist, which cannot be fulfilled by other capabilities of the product or process.
-    • Implementation Free. The requirement, while addressing what is necessary and sufficient in the system, avoids placing unnecessary constraints on the architectural design. The objective is to be implementation independent. The requirement states what is required, not how the requirement should be met.
-    • Unambiguous. The requirement is stated in such a way so that it can be interpreted in only one way. The requirement is stated simply and is easy to understand. 
-    • Consistent. The requirement is free of conflicts with other requirements. 
-    • Complete. The stated requirement needs no further amplification because it is measurable and sufficiently describes the capability and characteristics to meet the stakeholder's need. 
-    • Singular. The requirement statement includes only one requirement with no use of conjunctions. 
-    • Feasible. The requirement is technically achievable, does not require major technological advances, and fits within system constraints (e.g., cost, schedule, technical, legal, regulatory) with acceptable risk. 
-    • Traceable. The requirement is upwards traceable to specific documented stakeholder statement(s) of need, higher tier requirement, or other source (e.g., a trade or design study). The requirement is also downwards traceable to the specific requirements in the lower tier requirements specification or other system definition artefacts. That is, all parent-child relationships for the requirement are identified in tracing such that the requirement traces to its source and implementation. 
-    • Verifiable. The requirement has the means to prove that the system satisfies the specified requirement. Evidence may be collected that proves that the system can satisfy the specified requirement. Verifiability is enhanced when the requirement is measurable.
-
-Requirements should state 'what' is needed, not 'how'. Vague and general terms shall be avoided. They result in requirements that are often difficult or even impossible to verify or may allow for multiple interpretations. The following are types of unbounded or ambiguous terms: 
-    • Superlatives (such as 'best', 'most') 
-    • Subjective language (such as 'user friendly', 'easy to use', 'cost effective') 
-    • Vague pronouns (such as 'it', 'this', 'that') 
-    • Ambiguous adverbs and adjectives (such as 'almost always', 'significant', 'minimal') 
-    • Open-ended, non-verifiable terms (such as 'provide support', 'but not limited to', 'as a minimum')
-    • Comparative phrases (such as 'better than', 'higher quality')
-    • Loopholes (such as 'if possible', 'as appropriate', 'as applicable') 
-    • Negative statements (such as statements of system capability not to be provided)
-
-
-To describe each requirement, you should use the requirements writing template presented in section 5 Proposing a new requirements specification template (see: Towards a new template for the specification of requirements in semi-structured natural language or https://www.researchgate.net/publication/339396006_Towards_a_new_template_for_the_specification_of_requirements_in_semi-structured_natural_language).
-
- 
-Identify each requirement with a unique code. For example, FR01 (for functional requirements), PR02 (for performance requirements), UR03 (for usability requirements) ...
-
-
-Develop the following subsections.
 
 ## 3.1. Functions
 
