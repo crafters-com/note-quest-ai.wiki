@@ -150,7 +150,18 @@ Finally, no special packaging, export, or distribution requirements are consider
 
 
 ## 3.4. Constraints
-A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
+## 3.4 Constraints
+
+The design and implementation of **NoteQuest-AI** are subject to the following constraints:
+
+- **Regulatory Compliance:** The system must comply with Colombian data protection regulations, such as the Habeas Data Law, ensuring secure handling of personal and academic information.  
+- **Hardware Limitations:** The application shall run on standard devices (PCs, tablets, smartphones) with at least 1 GB of RAM and a stable internet connection. No specialized hardware is allowed.  
+- **Software Stack:** The backend shall be developed using Django with SQLite (or a similar relational database), and the frontend shall be based on React, HTML, and CSS, as defined in the project scope.  
+- **Integration Limitations:** External integrations are restricted to predefined services such as OCR for note digitization and a future connection to LMS platforms.  
+- **Parallel Operation:** The system shall support multiple concurrent users; however, very high concurrency may impact performance due to hosting limitations.  
+- **Security Protocols:** All communication between client and server shall be encrypted using HTTPS. No additional handshake protocols will be supported.  
+- **Project Scope Limitations:** Advanced accessibility features and enterprise-grade audit modules will not be included in the initial version of the system.  
+
 
 # 4. Video
 Add the link to the video, ensuring access: YouTube, Vimeo. 
