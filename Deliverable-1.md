@@ -150,8 +150,6 @@ Finally, no special packaging, export, or distribution requirements are consider
 
 
 ## 3.4. Constraints
-## 3.4 Constraints
-
 The design and implementation of **NoteQuest-AI** are subject to the following constraints:
 
 - **Regulatory Compliance:** The system must comply with Colombian data protection regulations, such as the Habeas Data Law, ensuring secure handling of personal and academic information.  
