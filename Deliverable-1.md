@@ -162,13 +162,4 @@ The design and implementation of **NoteQuest-AI** are subject to the following c
 
 
 # 4. Video
-Add the link to the video, ensuring access: YouTube, Vimeo. 
-All members must appear in the video. 
-Video length: minimum 5 minutes - maximum 7 minutes. 
-
-Content of the video: 
-    • Name of project or team. 
-    • Problem / opportunity / need. 
-    • Team members. 
-    • Proposed solution (explain your value proposal).
-    • Top 12 functional requirements (prioritization activity must be done first).
+[Este es el link del video](https://youtu.be/yWCkmjcGhuI?feature=shared)
