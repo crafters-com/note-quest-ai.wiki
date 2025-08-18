@@ -165,9 +165,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. This week we didn’t make much progress; we only defined some of the functional requirements.  
+2. Next week, we will focus on completing Delivery 1.
+3. No, I didn’t have any problems this week. 
 
 </details>
 
@@ -210,9 +210,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. Last week, we focused on the first deliverable and worked on building the foundation of **NoteQuest**.
+2. Next week, we will continue following the order of the functional requirements to move forward with the project’s development.
+3. Yes. The biggest challenge was identifying and articulating the potential limitations of our project
 
 </details>
 
