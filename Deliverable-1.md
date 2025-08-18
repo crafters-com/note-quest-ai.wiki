@@ -162,4 +162,4 @@ The design and implementation of **NoteQuest-AI** are subject to the following c
 
 
 # 4. Video
-[Este es el link del video](https://youtu.be/yWCkmjcGhuI?feature=shared)
+[LINK VIDEO](https://youtu.be/yWCkmjcGhuI?feature=shared)
