@@ -147,9 +147,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. I chose the method that helped the team prioritize the functional requirements, and I finished establishing all of them.
+2. The next step is to finish organizing the GitHub repository and the wiki.
+3. I didn't have any problems this week.
 
 </details>
 
@@ -192,9 +192,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. My teammates and I completed the first deliverable and recorded a video presenting some functional requirements.
+2. Next week, I will start working on the mockup for the web page.
+3. Despite initial communication hurdles, the team found ways to align and collaborate effectively as the project progressed.
 
 </details>
 
