@@ -216,7 +216,7 @@
 
 </details>
 
-# Weekly  (17/07/25)
+# Weekly 6 (21/08/25)
 
 1. **What did you do last week?**
 2. **What will you do next week?**
@@ -260,7 +260,7 @@
 </details>
 
 
-# Weekly  (17/07/25)
+# Weekly  (28/08/25)
 
 1. **What did you do last week?**
 2. **What will you do next week?**
