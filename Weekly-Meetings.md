@@ -156,9 +156,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. I developed the application shown for Deliverable 1, working on both the frontend and backend.
+2. The next week, I will continue working on the backend of the app, defining the data models and implementing basic functionalities.
+3. I didn’t have any problems this week.
 
 </details>
 
@@ -201,9 +201,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. I actively participated in the project, working on the backend development and also recording the video for the deliverable.
+2. Next week, my goal is to have more of the basic models fully implemented to begin working on the app’s key functionalities.
+3. I faced some challenges with communication among teammates and a few misunderstandings.
 
 </details>
 
