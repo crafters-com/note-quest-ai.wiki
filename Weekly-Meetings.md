@@ -226,9 +226,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2.
-3.   
+1. This week, we finished working on the functional requirements that we had established for Sprint 1. I also worked on Django Workshop 2, which helped me learn new functionalities.
+2. Next week, we will start working on the functional requirements defined for Sprint 2, as well as begin developing the project mockup.
+3. The only problem I had was the heavy academic workload from my other courses.  
 
 </details>
 
