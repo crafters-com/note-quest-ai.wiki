@@ -253,9 +253,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. This week, we finished working on the functional requirements established for Sprint 1.
+2. Next week, we will begin working on the functional requirements defined for Sprint 2.  
+3. Yes, I had a heavy academic, work, and personal workload, which made it difficult to complete Workshop 2 on time.
 
 </details>
 
