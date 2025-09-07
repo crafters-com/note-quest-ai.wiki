@@ -260,7 +260,93 @@
 </details>
 
 
-# Weekly  (28/08/25)
+# Weekly 7 (28/08/25)
+
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
+
+<details>
+<summary>Samuel Herrera Hoyos</summary>
+
+1. This week, I started working on the container and deployment diagrams with my teammates, as part of Deliverable #2.
+2. Next week, my goal is to finish refining the deployment and container diagrams.
+3. The only problem I had this week was the same as last week: having many assignments and projects from other courses, which limited my available time.  
+
+</details>
+
+<details>
+<summary>Juan Carlos Muñoz Trejos</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Mateo Villada Higuita</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Paula Andrea Arroyave Acevedo</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+# Weekly 8 (04/09/25)
+
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
+
+<details>
+<summary>Samuel Herrera Hoyos</summary>
+
+1. This week, I started working on the mockup of the application and all its views, using Figma.
+2. My plan for the upcoming week is to develop the functional requirements that were assigned to me for the application, to be presented in Deliverable #2.
+3. I didn’t have any problems.  
+
+</details>
+
+<details>
+<summary>Juan Carlos Muñoz Trejos</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Mateo Villada Higuita</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+<details>
+<summary>Paula Andrea Arroyave Acevedo</summary>
+
+1.
+2.
+3. 
+
+</details>
+
+# Weekly 9 (11/09/25)
 
 1. **What did you do last week?**
 2. **What will you do next week?**
@@ -302,4 +388,3 @@
 3. 
 
 </details>
-
