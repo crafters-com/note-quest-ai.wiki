@@ -235,9 +235,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. This week, I finished fixing all the functional requirementes and stablished what the team have to do in Sprint 2.
+2. Next week, I’ll begin working on my tasks for Sprint 2."
+3. I have a lot of things to do in other courses.
 
 </details>
 
@@ -279,9 +279,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. This week, I collaborated with my teammates to work on the diagrams, which are part of Deliverable #2.
+2. Next week, I will start working on the mockup.
+3. This week I had the same problem as last week, I have a lot of assignments.
 
 </details>
 
@@ -322,9 +322,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. This week, I began creating components for the mockup and worked on defining variables and styles in Figma to ensure design consistency.
+2. Next week, my goal is to complete all my assigned tasks and finalize the mockup for Deliverable #2.
+3. A blocker I faced was having multiple assignments from other courses, which limited the time I could dedicate to the project.
 
 </details>
 
