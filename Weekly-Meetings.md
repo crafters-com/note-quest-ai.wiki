@@ -244,9 +244,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. This week, we completed the functional requirements planned for Sprint 1. I also worked on Django Workshop 2, which allowed me to explore and practice new functionalities.
+2. Next week, we will begin working on the functional requirements defined for Sprint 2, and I will focus on UML diagrams.
+3. The main difficulty I faced was managing the heavy academic workload from my other courses.
 
 </details>
 
@@ -288,9 +288,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. This week, I worked with my teammates on the container and deployment diagrams for Deliverable #2, and I also focused on assigning some development tasks to the team members.
+2. Next week, my main focus will be on the development of functionalities, primarily from the backend.
+3. The main challenge I faced this week continues to be the heavy academic workload from other courses, which limited my available time.
 
 </details>
 
@@ -331,9 +331,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. This week, I already started working on the development of the functionalities that were assigned to me.
+2. My plan for the upcoming week is to assign new development tasks to my teammates.
+3. The main difficulty I faced was, as usual, the heavy academic workload from other courses.
 
 </details>
 
