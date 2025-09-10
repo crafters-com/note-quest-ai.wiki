@@ -297,9 +297,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. Last week, we finished working on the functional requirements established for Sprint 1.
+2. My goal for next week is to refine and complete both the deployment and container diagrams.
+3. I had several assignments and projects from other courses, which limited the time I could dedicate to this project.
 
 </details>
 
@@ -340,9 +340,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. Last week, I focused on the diagrams for the application. However, I wasn’t able to make as much progress as expected.
+2. I will continue working on Deliverable #2, completing the pending tasks to meet the functional requirements.
+3. Yes, I faced some personal issues that limited my time and made it difficult to advance at the pace I wanted.
 
 </details>
 
