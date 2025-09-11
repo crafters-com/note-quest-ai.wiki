@@ -23,8 +23,7 @@ We have already set up the GitHub repository with clear contributions from all t
 ---
 
 ## 4. Video
-Crear un video de **4 a 5 minutos** que incluya:  
-[Video](youtube.com)
+[Video](https://youtu.be/CW2dNdHhciE)
 
 ---
 
