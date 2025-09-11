@@ -1,6 +1,19 @@
 # Sprint retrospective
 
 ### Sprint #1
-What should we continue to do (best practices)? 
-What should we start doing (process improvements)? 
-What should we stop doing (process problems and bottlenecks)?).
+
+<details>
+<summary>What should we continue to do (best practices)? </summary>
+We
+</details>
+
+<details>
+<summary>What should we start doing (process improvements)? </summary>
+
+</details>
+
+<details>
+<summary>What should we stop doing (process problems and bottlenecks)?
+ </summary>
+
+</details>
