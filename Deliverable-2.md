@@ -1,47 +1,17 @@
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-<img width="1832" height="653" alt="Deployment-Deployment" src="https://github.com/user-attachments/assets/746d2ead-c7d0-42ba-9f70-4c0540b6e905" />
+<img width="1733" height="653" alt="Deployment-Deployment drawio (1)" src="https://github.com/user-attachments/assets/d6a4bfab-dfe8-4252-9382-2eeca3ea91ce" />
+
 
 ### 1.2. Component Diagram
-Diseñar un **Component Diagram** que muestre:  
+<img width="1278" height="683" alt="image" src="https://github.com/user-attachments/assets/ecb8c3d8-6a33-4eca-86ae-d61561deedcc" />
 
-- Los módulos de software.  
-- Relaciones de dependencia entre componentes.  
-- Descripción de cada módulo y su rol dentro de la arquitectura.  
-- Vista de implementación enfocada en la **integración del proyecto**.  
 
-**Herramientas recomendadas**:  
-- draw.io  
-- GenMyModel  
-
-**Guías y ejemplos**:  
-- [YouTube](https://www.youtube.com/watch?v=o5kOHVZ08o0)  
-- [Visual Paradigm](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-component-diagram/)  
-- [UML Diagrams](https://www.uml-diagrams.org/component-diagrams.html)  
-- [Agile Modeling](http://agilemodeling.com/artifacts/componentDiagram.htm)  
-- [Lucidchart](https://www.lucidchart.com/pages/uml-component-diagram)  
-- [Software Architecture Patterns](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)  
-
----
 
 ### 1.3. Data Model
-Construir un **Relational Database Model (RDS)** como versión refinada del modelo de dominio.  
-Debe incluir:  
+![WhatsApp Image 2025-09-10 at 20 40 31_b1b56180](https://github.com/user-attachments/assets/f15c5395-4468-4baa-b1e6-9b8534a23bb9)
 
-- Entidades.  
-- Relaciones (1:1, 1:N, N:M).  
-- Claves primarias y foráneas.  
-- Atributos principales de cada entidad.  
-
-**Herramientas recomendadas**:  
-- draw.io  
-- GenMyModel  
-
-**Guías y ejemplos**:  
-- [YouTube](https://www.youtube.com/watch?v=6ey2CXVXpJ0&t=12s)  
-
----
 
 ## 2. Mockups
 Diseñar **mockups o wireframes** de las vistas/ventanas de la solución correspondientes a los requisitos de Sprint 2.  
@@ -58,13 +28,7 @@ Los gráficos deben responder:
 ---
 
 ## 3. Repository
-Configurar un **repositorio en GitHub** que contenga:  
-
-- Commits de todos los miembros del equipo (con comentarios claros y descriptivos).  
-- Archivo **requirements.txt** con todas las librerías necesarias antes de ejecutar el programa.  
-- Archivo **README.md** con:  
-  - Instrucciones para ejecutar el programa.  
-  - Comandos y parámetros necesarios.  
+We have already set up the GitHub repository with clear contributions from all team members, each commit including descriptive messages. The repository also contains a `requirements.txt` file with all the necessary dependencies, and a `README.md` that provides step-by-step instructions, required commands, and parameters to properly run the project.
 
 ---
 
@@ -89,20 +53,14 @@ Crear un video de **4 a 5 minutos** que incluya:
 ---
 
 ## 5. Project Management
-### 5.1. Reuniones semanales
-Cada integrante debe responder:  
-- ¿Qué hice la semana pasada?  
-- ¿Qué voy a hacer esta semana?  
-- ¿Hay algún obstáculo en el camino?  
+### 5.1. Weeklys
+[Weeklys](https://github.com/crafters-com/note-quest-ai/wiki/Weekly-Meetings)
 
 ### 5.2. Sprint Retrospective
-El equipo debe responder:  
-- **Continuar haciendo**: Buenas prácticas.  
-- **Empezar a hacer**: Mejoras de proceso.  
-- **Dejar de hacer**: Problemas y cuellos de botella.  
+[Retrospective](https://github.com/crafters-com/note-quest-ai/wiki/Retrospective)
 
 ### 5.3. Documentación
-- Registrar **asignaciones de clase** en el Wiki.  
-- Actualizar **requisitos, tareas y responsables** con su estado actual.  
+[Tasks](https://github.com/crafters-com/note-quest-ai/wiki/Tasks)  
+[Backlog](https://github.com/orgs/crafters-com/projects/1/views/3)
 
 ---
