@@ -1,9 +1,7 @@
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-<img width="1832" height="653" alt="Deployment-Deployment" src="https://github.com/user-attachments/assets/746d2ead-c7d0-42ba-9f70-4c0540b6e905" />
-
-### 1.2. Component Diagram
+![Deployment-Deployment](https://github.com/user-attachments/assets/87d3e1c3-606d-45a1-bfd2-e770cc9b7e89)### 1.2. Component Diagram
 Diseñar un **Component Diagram** que muestre:  
 
 - Los módulos de software.  
