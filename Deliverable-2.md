@@ -1,27 +1,7 @@
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-Crear un **Deployment Diagram** que ilustre la integración de los diferentes elementos del sistema: software, hardware y redes.  
-Este diagrama debe ser una **versión refinada** del diseño de alto nivel e incluir:
-
-- Nodos (servidores, dispositivos, redes).  
-- Artefactos desplegados en cada nodo.  
-- Tecnologías empleadas (nombre y versión).  
-- Conexiones y protocolos de comunicación.
-
-**Herramientas recomendadas**:  
-- draw.io  
-- GenMyModel  
-
-**Guías y ejemplos**:  
-- [YouTube](https://www.youtube.com/watch?v=o5kOHVZ08o0)  
-- [Visual Paradigm](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-deployment-diagram/)  
-- [IBM](https://www.ibm.com/support/knowledgecenter/SS8PJ7_9.5.0/com.ibm.xtools.modeler.doc/topics/cdepd.html)  
-- [Creately](https://creately.com/blog/diagrams/deployment-diagram-tutorial/)  
-- [Tutorialspoint](https://www.tutorialspoint.com/uml/uml_deployment_diagram.htm)  
-- [Lucidchart](https://www.lucidchart.com/pages/uml-deployment-diagram)  
-
----
+<img width="1832" height="653" alt="Deployment-Deployment" src="https://github.com/user-attachments/assets/746d2ead-c7d0-42ba-9f70-4c0540b6e905" />
 
 ### 1.2. Component Diagram
 Diseñar un **Component Diagram** que muestre:  
