@@ -14,17 +14,7 @@
 
 
 ## 2. Mockups
-Diseñar **mockups o wireframes** de las vistas/ventanas de la solución correspondientes a los requisitos de Sprint 2.  
-
-Los gráficos deben responder:  
-1. **¿Qué?** Grupos principales de contenido.  
-2. **¿Dónde?** Estructura de la información.  
-3. **¿Cómo?** Interacción básica y visualización en la interfaz.  
-
-**Guías y ejemplos**:  
-- [Mockplus](https://www.mockplus.com/blog/post/wireframe-mockup-prototype-selection-of-prototyping-tools)  
-- [Brainhub](https://brainhub.eu/blog/difference-between-wireframe-mockup-prototype/)  
-
+https://www.figma.com/design/i0QblafZ3fE8qc817mvDvR/noteQuest?node-id=29-5&p=f&m=dev
 ---
 
 ## 3. Repository
