@@ -24,21 +24,7 @@ We have already set up the GitHub repository with clear contributions from all t
 
 ## 4. Video
 Crear un video de **4 a 5 minutos** que incluya:  
-
-1. **Pitch (1 minuto, 1 integrante)**  
-   - Presentación del equipo.  
-   - Nombre del proyecto.  
-   - Problema identificado.  
-   - Solución propuesta.  
-   - Estado actual y objetivos futuros.  
-
-   📺 Video de apoyo: [Ejemplo Pitch](https://youtu.be/554Fwv7jQMI)  
-
-2. **Explicación de requisitos (2 minutos)**  
-   - Explicar (sin leer) los requisitos trabajados en esta entrega.  
-
-3. **Evidencia (2 minutos)**  
-   - Mostrar el cumplimiento de los requisitos planeados en esta iteración.  
+[Video](youtube.com)
 
 ---
 
