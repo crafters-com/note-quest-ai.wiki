@@ -17,3 +17,21 @@ We should start improving the way we manage our GitHub repository. The professor
  </summary>
 We should stop delaying some tasks because of communication gaps within the team. Sometimes responses take too long, which slows down the progress. In addition, we all have a heavy academic workload from other courses, so we need to organize ourselves better and dedicate more time to this project.
 </details>
+
+### Sprint #2
+
+<details>
+<summary>What should we continue to do (best practices)? </summary>
+We should continue distributing the requirements in a proper and balanced way, following the GitHub backlog. In addition, we should keep using the Figma prototype as our main reference.
+</details>
+
+<details>
+<summary>What should we start doing (process improvements)? </summary>
+We should start having more frequent meetings to track our progress and manage our time better. Also, following the professor’s recommendations, we want to explore the RAG system and begin implementing text in LaTeX and Markdown.
+</details>
+
+<details>
+<summary>What should we stop doing (process problems and bottlenecks)?
+ </summary>
+We should stop focusing on requirements that are not essential for the project and instead prioritize the most important ones. Moreover, we should avoid leaving tasks until just before the deadline.
+</details>
