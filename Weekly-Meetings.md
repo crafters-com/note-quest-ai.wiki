@@ -408,9 +408,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.Last week, I updated the project configuration to match the current libraries and implemented consistent user context throughout all views.
-2.The next week I will 
-3. 
+1. Last week, I updated the project configuration to match the current libraries and implemented consistent user context throughout all views.
+2. Next week, I will start organizing the views with my team to make them more practical and user-friendly.
+3. There were several errors in the code related to the user context implementation.
 
 </details>
 
