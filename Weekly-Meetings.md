@@ -383,9 +383,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. I started watching videos to learn about front-end construction.
+2. I will continue working on the front-end. 
+3. Yes, I didn’t have much knowledge about what additional technologies I could use
 
 </details>
 
@@ -426,9 +426,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. Last week I continued working on the front-end. 
+2. I will keep working on the same.  
+3. Yes, I had some issues with commits because of internet problems, and they weren’t uploading.
 
 </details>
 
@@ -469,8 +469,8 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. I continued working on the front-end.
+2. I will start working on the design of the profiles and the quizzes.  
+3. Yes, I had many personal matters, so I wasn’t able to make much progress.
 
 </details>
