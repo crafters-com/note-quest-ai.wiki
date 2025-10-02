@@ -451,9 +451,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. My team and I improved the views to make them more user-friendly.
+2. Next week, I will begin adding the quizzes view.
+3. There were no blockers this week.
 
 </details>
 
