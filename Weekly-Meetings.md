@@ -365,9 +365,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. Last week, I reorganized the project settings and installed new libraries to help the team develop the project more efficiently.
+2. Next week, I will adjust all the settings to match the current libraries so they can be used efficiently.
+3. When I installed the libraries, I ran into several errors caused by version mismatches.
 
 </details>
 
