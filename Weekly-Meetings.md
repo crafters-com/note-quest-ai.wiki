@@ -408,8 +408,8 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
+1.Last week, I updated the project configuration to match the current libraries and implemented consistent user context throughout all views.
+2.The next week I will 
 3. 
 
 </details>
