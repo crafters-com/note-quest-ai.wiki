@@ -356,9 +356,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2.
-3.   
+1. Last week, I finished developing the functional requirements of the application that were assigned to me for Deliverable 2.
+2. For this week, my plan is to make progress on the new functionalities that we will implement for the third deliverable.
+3. I didn’t have any major problems this week.
 
 </details>
 
@@ -399,9 +399,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2.
-3.   
+1. Last week, we presented Deliverable 2, so we listened to and took note of the professor’s recommendations for future submissions
+2. Based on the professor’s feedback, I plan to start researching what new elements could be useful for our project and how we can implement them.
+3. I didn’t have any major problems; the only challenge was discussing the professor’s recommendations with the team and making decisions together.  
 
 </details>
 
@@ -442,9 +442,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2.
-3.   
+1. Last week, together with my team, we finished organizing the backend and frontend connections that were causing issues.
+2. This week, I want to continue working on the backend of the project to implement the new functionalities.
+3. The main problem we had was that connecting the backend and frontend with React was not easy, as there were many errors.  
 
 </details>
 
@@ -486,9 +486,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2.
-3.   
+1. Last week, I learned about Nielsen’s 10 usability heuristics.
+2. This week, I want to start thinking about how we can apply these principles to our project, specifically in the frontend design.
+3. I didn’t have any problems this week.
 
 </details>
 
