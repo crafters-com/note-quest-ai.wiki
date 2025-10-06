@@ -374,9 +374,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. I set up the base for the AI module and started working on the file upload system.
+2. Begin developing the OCR system to extract text from uploaded files and images.
+3. Miscommunication and lack of task coordination among team members.
 
 </details>
 
@@ -417,9 +417,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. I started implementing OCR to convert uploaded images and documents into text. I also aligned the AI work with the notes and notebooks modules.
+2. Finish OCR integration and start researching and structuring the RAG system.
+3. Delays and lack of follow-up from some teammates.
 
 </details>
 
@@ -460,9 +460,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. I completed the OCR integration and prepared the first version of the RAG pipeline.
+2. Continue improving and connecting the RAG system with the AI-generated content.
+3. Some coordination issues and delays from other parts of the system.
 
 </details>
 
@@ -504,9 +504,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1.
-2.
-3. 
+1. I continued refining the RAG system, improving how it retrieves and processes notes. I also started internal tests to evaluate accuracy and performance, while assisting the team with integration issues.
+2. Complete the RAG integration, finalize testing, and prepare documentation for the AI module delivery.
+3. Some technical adjustments were needed to align the RAG results with the existing notes and notebooks data.
 
 </details>
 
