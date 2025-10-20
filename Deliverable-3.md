@@ -35,16 +35,20 @@ We use an MVC architecture where each component is, for the most part, directly 
 # 2. Corporate Image
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an isotype, logotype, logo, etc.), the Slogan, and the color palette. Add screenshots of the main interfaces of the product in which it is evident that the elements of your brand identity are already integrated].
 
+### 🔹 Logo
+
 ![logo](https://github.com/crafters-com/note-quest-ai/blob/main/frontend/src/assets/icons/logo.svg)
 
-Color palette:
+### Color Palette
 
-Primary color: #095256
-Secundary color: #F9DA58
-Gray-100: #E9F1F7
-Gray-300: #DBD8CB
-Gray-500: #B7B8BA
-Dark: #1B1725
+| Name | Hex Code | Preview |
+|------|-----------|----------|
+| Primary | `#095256` | ![#095256](https://placehold.co/25x25/095256/095256.png) |
+| Secondary | `#F9DA58` | ![#F9DA58](https://placehold.co/25x25/F9DA58/F9DA58.png) |
+| Gray-100 | `#E9F1F7` | ![#E9F1F7](https://placehold.co/25x25/E9F1F7/E9F1F7.png) |
+| Gray-300 | `#DBD8CB` | ![#DBD8CB](https://placehold.co/25x25/DBD8CB/DBD8CB.png) |
+| Gray-500 | `#B7B8BA` | ![#B7B8BA](https://placehold.co/25x25/B7B8BA/B7B8BA.png) |
+| Dark | `#1B1725` | ![#1B1725](https://placehold.co/25x25/1B1725/1B1725.png) |
 
 ---
 
