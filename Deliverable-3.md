@@ -57,10 +57,9 @@ Now you will note the difference
 
 ### Evidence 
 
-<img width="1861" height="989" alt="Captura de pantalla 2025-10-19 224605" src="https://github.com/user-attachments/assets/f8ce369e-66ec-41d7-806a-dfd887d7ff13" />
+<img width="1856" height="991" alt="Captura de pantalla 2025-10-19 225118" src="https://github.com/user-attachments/assets/46a14518-9267-4dc7-947b-8f63d276ffa0" />
 
-
-<img width="1475" height="225" alt="Captura de pantalla 2025-10-19 223936" src="https://github.com/user-attachments/assets/a3f175a8-f500-4f1e-9553-9b2828e816a9" />
+<img width="1838" height="984" alt="Captura de pantalla 2025-10-19 225130" src="https://github.com/user-attachments/assets/ea07b209-9749-447f-8542-7e69aafacf16" />
 
 ---
 
