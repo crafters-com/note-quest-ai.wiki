@@ -41,7 +41,7 @@ We use an MVC architecture where each component is, for the most part, directly 
 
 ### Slogan
 
-
+Now you will note the difference
 
 ### Color Palette
 
