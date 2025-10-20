@@ -29,8 +29,16 @@ We use an MVC architecture where each component is, for the most part, directly 
 
 
 ## 1.3. Data Model
-[Improve your Relational Database Model (RDS). This diagram should be designed using GenMyModel and adhere to the graphical notation rules for RDSs. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).]
+![WhatsApp Image 2025-10-20 at 00 05 21_d6a9dfbb](https://github.com/user-attachments/assets/81ea7f0e-666c-4696-88f5-b6e147922760)
 
+### **What Changed**
+
+* Added the complete Quiz model, including questions, options, attempts, and user answers.
+* Included quiz configuration fields (number of questions and type).
+* Created a bridge table (QuizSource) to link quizzes with multiple notes, files, or local uploads.
+* Linked AIRequest and AIResult with Note/File for content processing and summarization.
+* Added a relation between StudySession and Note, with optional activity log support.
+* Added new file storage fields and .docx format support.
 ---
 
 # 2. Corporate Image
