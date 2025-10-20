@@ -35,6 +35,8 @@ We use an MVC architecture where each component is, for the most part, directly 
 # 2. Corporate Image
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an isotype, logotype, logo, etc.), the Slogan, and the color palette. Add screenshots of the main interfaces of the product in which it is evident that the elements of your brand identity are already integrated].
 
+![logo](https://github.com/crafters-com/note-quest-ai/blob/main/frontend/src/assets/icons/logo.svg)
+
 Color palette:
 
 Primary color: #095256
