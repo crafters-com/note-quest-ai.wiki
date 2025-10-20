@@ -68,7 +68,9 @@ Now you will note the difference
 ---
 
 # 4. Video
+
 [Video](https://www.youtube.com/watch?v=SqZbe9vKuB8)
+
 ---
 
 # 5. Project Management
