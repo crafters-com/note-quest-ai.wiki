@@ -35,6 +35,15 @@ We use an MVC architecture where each component is, for the most part, directly 
 # 2. Corporate Image
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an isotype, logotype, logo, etc.), the Slogan, and the color palette. Add screenshots of the main interfaces of the product in which it is evident that the elements of your brand identity are already integrated].
 
+Color palette:
+
+Primary color: #095256
+Secundary color: #F9DA58
+Gray-100: #E9F1F7
+Gray-300: #DBD8CB
+Gray-500: #B7B8BA
+Dark: #1B1725
+
 ---
 
 # 3. Repository
