@@ -539,9 +539,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. Last week I didn't make any progress.
+2. I plan to check in with my team to see if they need any support, and I’ll assist them wherever I can to help move the project forward.
+3. No blockers—I was on vacation.
 
 </details>
 
