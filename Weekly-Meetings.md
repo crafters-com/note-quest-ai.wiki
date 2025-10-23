@@ -582,9 +582,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. I supported one of my teammates in completing a section of the project, helping ensure that part was finalized and aligned with our overall goals.
+2. I plan to begin developing the gamification section, focusing on features that enhance user engagement and motivation.
+3. No, I didn’t encounter any problems this week.
 
 </details>
 
