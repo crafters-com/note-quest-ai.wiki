@@ -495,9 +495,9 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1.
-2.
-3. 
+1. I finished implementing the friends endpoint and integrated it into the frontend, ensuring consistent functionality across views.
+2. I plan to finalize the remaining details of the friends view, ensuring design consistency and smooth user interaction across all components
+3. No, I didn’t encounter any issues while completing my tasks this week.
 
 </details>
 
