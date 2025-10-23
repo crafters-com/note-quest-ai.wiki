@@ -530,9 +530,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2. 
-3. 
+1. I couldn’t make much progress, but I spent some time thinking about what new features we could implement in our project for Deliverable 3.
+2. Next week, I’ll finish updating the project wiki for Deliverable.
+3. There were no problems this week.
 
 </details>
 
@@ -573,9 +573,9 @@
 <details>
 <summary>Samuel Herrera Hoyos</summary>
 
-1. 
-2. 
-3. 
+1. Last week, I started implementing the Markdown editor.
+2. Next week, I will start separating and organizing the functional requirements from the backlog for Deliverable 4.
+3. I had some issues while migrating from the old editor (Tiptap) to the new Markdown editor.
 
 </details>
 
