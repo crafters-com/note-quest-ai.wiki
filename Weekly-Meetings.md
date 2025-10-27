@@ -600,7 +600,7 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.Last week, I had some errors in my code, and a teammate helped me fix them because I was working on a different repository.
+1. Last week, I had some errors in my code, and a teammate helped me fix them because I was working on a different repository.
 2. Next week, I plan to start working on the dashboard and continue implementing the remaining functionalities.
 3. Yes, my main issue was that I was working on the wrong repository, so I lost a lot of time moving everything. Also, I couldn’t make a pull on GitHub, which is why my commits don’t appear
 
