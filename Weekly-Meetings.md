@@ -514,9 +514,9 @@
 
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. I worked on the profile view and implemented some functional features.
+2. I will continue implementing the remaining functionalities.
+3. Yes, I couldn’t push my changes to GitHub due to a permission issue, so I had to create a new access token to fix it.
 
 </details>
 
@@ -557,9 +557,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1. I didn’t make much progress this week, but I worked a bit on the profile view and some minor functionalities.
+2. Next week, I plan to start working on the progress view and continue adding more features.
+3. Yes, I was blocked mainly because of several personal commitments that limited my time, and I also had to create a new GitHub access token.
 
 </details>
 
@@ -600,9 +600,9 @@
 <details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
-1.
-2.
-3. 
+1.Last week, I had some errors in my code, and a teammate helped me fix them because I was working on a different repository.
+2. Next week, I plan to start working on the dashboard and continue implementing the remaining functionalities.
+3. Yes, my main issue was that I was working on the wrong repository, so I lost a lot of time moving everything. Also, I couldn’t make a pull on GitHub, which is why my commits don’t appear
 
 </details>
 
