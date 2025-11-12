@@ -520,7 +520,7 @@
 
 </details>
 
-# Weekly 13 (09/10/25)
+# Weekly 13 (16/10/25)
 
 1. **What did you do last week?**
 2. **What will you do next week?**
@@ -563,7 +563,7 @@
 
 </details>
 
-# Weekly 14 (16/10/25)
+# Weekly 14 (23/10/25)
 
 1. **What did you do last week?**
 2. **What will you do next week?**
@@ -605,4 +605,19 @@
 3. Yes, my main issue was that I was working on the wrong repository, so I lost a lot of time moving everything. Also, I couldn’t make a pull on GitHub, which is why my commits don’t appear
 
 </details>
+
+
+# Weekly 15 (30/10/25)
+
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
+
+# Weekly 16 (06/10/25)
+
+1. **What did you do last week?**
+2. **What will you do next week?**
+3. **Were there any blockers that affected your progress?**
+
 
