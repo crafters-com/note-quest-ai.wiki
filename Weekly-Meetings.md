@@ -548,9 +548,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1. 
-2. 
-3. 
+1. Last week, I continued integrating the OCR processing system with file uploads and started preparing the backend structure for new AI-powered functionalities.
+2. Next week, I will begin implementing the first version of the note improvement and fact-checking feature using OpenAI models.
+3. The main blockers were related to compatibility issues between OCR libraries and text extraction modules, which required several adjustments to the dependencies.
 
 </details>
 
@@ -591,9 +591,9 @@
 <details>
 <summary>Mateo Villada Higuita</summary>
 
-1. 
-2. 
-3. 
+1. I implemented the AI-based note enhancement module, connecting it with the backend and defining endpoints for automatic note improvement and fact-checking. I also helped optimize the file processing pipeline and improved error handling.
+2. Next week, I plan to focus on finalizing the backend documentation, ensuring all AI modules are clearly explained and stable for Deliverable 4.
+3. There were minor blockers due to environment inconsistencies when testing the OpenAI integration locally, but they were resolved after adjusting environment variables and dependencies.
 
 </details>
 
