@@ -78,6 +78,7 @@
 ## 4. Repository
 
 [Repository](https://github.com/crafters-com/note-quest-ai)
+
 ---
 
 ## 5. Video
