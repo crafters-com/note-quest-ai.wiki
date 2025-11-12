@@ -1,4 +1,4 @@
-# Deliverable 4: PMV + Documentation
+# Deliverable 4
 
 ## 1. Project Requirements
 
@@ -17,27 +17,19 @@
 ## 2. System Design
 
 ### 2.1 Deployment View
-> Deployment Diagram illustrating how the different elements of the system (physical product, software, hardware, networks) are integrated to provide the required functionality.  
-> Include the technologies used, including names and, if applicable, versions of those technologies.  
-> This diagram must respect the rules of the graphical notation of UML.
+![deployment diagram](https://github.com/user-attachments/assets/4838ee18-8972-4327-b13a-1533993333d2)
 
-*(Insert your UML Deployment Diagram here as an image or link)*
 
 ---
 
 ### 2.2 Implementation View
-> Component Diagram representing the software modules and their dependency relationships.  
-> The diagram must represent all functional requirements developed.  
-> This diagram must respect the rules of the graphical notation of UML.
+<img width="1600" height="729" alt="image" src="https://github.com/user-attachments/assets/0458a88d-8398-4fd6-b9c1-ebb334bd8ece" />
 
-*(Insert your UML Component Diagram here as an image or link)*
 
 ---
 
 ### 2.3 Data Model
-> Data Model of your software. It is suggested to make a standardized relational model.
-
-*(Insert your ER or relational data model diagram here)*
+![WhatsApp Image 2025-10-20 at 00 05 21_d6a9dfbb](https://github.com/user-attachments/assets/81ea7f0e-666c-4696-88f5-b6e147922760)
 
 ---
 
@@ -55,14 +47,7 @@
 
 ## 4. Repository
 
-> In GitHub or AzureDevOps should be the repository with the commits of each of the members.  
-> Each commit must have descriptive and clear comments (indicating which requirement is being developed).  
-
-**In the README file include:**
-- Libraries that must be installed before running the program.
-- Commands (with parameters, if required) to install the libraries.
-- Commands (with parameters, if required) to run the program.
-
+[Repository](https://github.com/crafters-com/note-quest-ai)
 ---
 
 ## 5. Video
@@ -86,39 +71,18 @@ All members must appear at some point in the video.
 ## 6. Project Management
 
 ### 6.1 Backlog
-> Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.
-
-*(Insert your backlog table or link here)*
+[Backlog](https://github.com/orgs/crafters-com/projects/1/views/3)
 
 ---
 
 ### 6.2 Weekly Meetings
-> Record weekly meetings (each student should answer):
-- What did you do last week?  
-- What are you going to do this week?  
-- Are there any obstacles in the way?
+[Weekly Meetings](https://github.com/crafters-com/note-quest-ai/wiki/Weekly-Meetings)
 
-> Meetings with the Product Owner must be recorded.  
-> Follow-up activities with project managers should be participated in and recorded.
-
-*(Insert meeting log table or bullet list)*
 
 ---
 
 ### 6.3 Retrospective
-> Record Sprint Retrospective after the Sprint Review.  
-> Answer the questions:
-- What should we continue to do (best practices)?  
-- What should we start doing (process improvements)?  
-- What should we stop doing (process problems and bottlenecks)?
+[Retrospective](https://github.com/crafters-com/note-quest-ai/wiki/Retrospective)
 
 ---
 
-## 7. Sprint Review
-
-> 1. Pitch from a single team member.  
-> 2. Demo of functionality by member, representing the most relevant part of the problem.  
-> 3. Deployed application.  
-> 4. Present the requirements developed for this Sprint (those of greatest value to the final product).
-
-> *Note: Review is made during class time.*
