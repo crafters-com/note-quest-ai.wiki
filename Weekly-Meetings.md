@@ -612,7 +612,14 @@
 1. **What did you do last week?**
 2. **What will you do next week?**
 3. **Were there any blockers that affected your progress?**
+<details>
+<summary>Samuel Herrera Hoyos</summary>
 
+1. We defined what we are going to work on for the final deliverable.
+2. I will work on creating the landing page for our application.
+3. No, there were no blockers.
+
+</details>
 
 # Weekly 16 (06/10/25)
 
@@ -620,4 +627,11 @@
 2. **What will you do next week?**
 3. **Were there any blockers that affected your progress?**
 
+<details>
+<summary>Samuel Herrera Hoyos</summary>
 
+1. I finished the landing page with the main features of the application.
+2. I will meet with people to test the app and gather their comments and observations.
+3. I had some issues with my personal computer, but they are already resolved.
+
+</details>
