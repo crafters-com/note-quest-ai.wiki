@@ -65,13 +65,11 @@
 
 ## 3. Usability Analysis
 
-> Perform a usability analysis of the solution.  
-> Capture information of two or three users interacting with the solution and fill in the following table.
-
 | Comment / Observation | Possible Improvement Action | Improvement Implementation (Yes / No) |
 |------------------------|-----------------------------|---------------------------------------|
-|                        |                             |                                       |
-|                        |                             |                                       |
+|     The app currently only allows uploading .md files, which limits the variety of content students can share.                   |   Enable support for additional file types (PDF, images, Word documents, etc.).                          |                   No                    |
+| When no notes are created, users are unable to upload files.                       |         Allow file uploads even when no notes exist, by enabling a standalone upload option.                    |                     Yes                  |
+| The Markdown editor does not support mathematical formatting.  |  Integrate math rendering tools such as KaTeX or MathJax for mathematical expressions.   |  No |
 
 ---
 
