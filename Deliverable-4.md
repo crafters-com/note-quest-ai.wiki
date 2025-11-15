@@ -14,7 +14,7 @@
 | FR09 | While a user is viewing a specific note, the system shall provide a list of all the files attached to it, showing the name and type for each file. |Y | 3|
 | FR10 | After a file has been successfully uploaded to a note, the system shall display a "Process with AI" button. |Y |3 |
 | FR11 | If the user clicks the "Process with AI" button, then the system shall initiate the analysis of the attached file's content. |Y | 3|
-| FR12 | The system shall be able to process a file's content to generate a summary. The generated summary shall contain a minimum of 3 sentences and shall be appended to the end of the current note content. | | 3|
+| FR12 | The system shall be able to process a file's content to generate a summary. The generated summary shall contain a minimum of 3 sentences and shall be appended to the end of the current note content. | Y| 3|
 | FR13 | The system should be able to analyze a file's content to generate tags based on its key concepts. The system shall generate a minimum of 3 tags. | | |
 | FR14 | The system shall provide the user with the ability to select one or more existing notes or upload local files (`.txt`, `.pdf`, `.docx`) as the source for quiz generation. | |3|
 | FR15 | Before generating a quiz, the system shall provide a configuration interface. |N | |
