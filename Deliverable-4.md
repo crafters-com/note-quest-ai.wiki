@@ -16,7 +16,7 @@
 | FR11 | If the user clicks the "Process with AI" button, then the system shall initiate the analysis of the attached file's content. |Y | 3|
 | FR12 | The system shall be able to process a file's content to generate a summary. The generated summary shall contain a minimum of 3 sentences and shall be appended to the end of the current note content. | Y| 3|
 | FR13 | The system should be able to analyze a file's content to generate tags based on its key concepts. The system shall generate a minimum of 3 tags. | N| |
-| FR14 | The system shall provide the user with the ability to select one or more existing notes or upload local files (`.txt`, `.pdf`, `.docx`) as the source for quiz generation. | |3|
+| FR14 | The system shall provide the user with the ability to select one or more existing notes or upload local files (`.txt`, `.pdf`, `.docx`) as the source for quiz generation. |Y |3|
 | FR15 | Before generating a quiz, the system shall provide a configuration interface. |N | |
 | FR16 | Within the configuration interface, the system shall provide the user with the ability to select the number of questions, from 1 to 5. |N | |
 | FR17 | Within the configuration interface, the system shall provide the user with the ability to select the question type from "Multiple Choice" or "True / False". | N| |
