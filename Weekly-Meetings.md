@@ -621,6 +621,15 @@
 
 </details>
 
+<details>
+<summary>Juan Carlos Muñoz Trejos</summary>
+
+1. I supported one of my teammates in completing a section of the project, helping ensure that part was finalized and aligned with our overall goals.
+2. I plan to begin developing the gamification section, focusing on features that enhance user engagement and motivation.
+3. No, I didn’t encounter any problems this week.
+
+</details>
+
 # Weekly 16 (06/10/25)
 
 1. **What did you do last week?**
@@ -633,5 +642,14 @@
 1. I finished the landing page with the main features of the application.
 2. I will meet with people to test the app and gather their comments and observations.
 3. I had some issues with my personal computer, but they are already resolved.
+
+</details>
+
+<details>
+<summary>Juan Carlos Muñoz Trejos</summary>
+
+1. I supported one of my teammates in completing a section of the project, helping ensure that part was finalized and aligned with our overall goals.
+2. I plan to begin developing the gamification section, focusing on features that enhance user engagement and motivation.
+3. No, I didn’t encounter any problems this week.
 
 </details>
