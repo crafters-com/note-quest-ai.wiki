@@ -629,6 +629,13 @@
 3. No, I didn’t encounter any problems this week.
 
 </details>
+<summary>Paula Andrea Arroyave Acevedo</summary>
+
+1. Last week, I worked on the user profile section and made progress on the scoreboard functionality. I focused on getting the structure and basic interactions ready.
+2. Next week, I’m planning to move on to the gamification features, making sure they support user engagement and feel consistent with the rest of the project.
+3. No, I didn’t run into any blockers this week. Everything went smoothly.
+
+</details>
 
 # Weekly 16 (06/10/25)
 
@@ -651,4 +658,11 @@
 1. I implemented the gamification section, integrating the backend with the frontend through the defined endpoints.
 2. Next week, I will continue refining the gamification features to ensure smooth interaction and user engagement.
 3. Yes, the main blocker was the amount of work from my other courses, which limited my availability.
+</details>
+
+<summary>Paula Andrea Arroyave Acevedo</summary>
+
+1. Over the past week, I spent my time developing the profile module and setting up the core parts of the scoreboard. I mainly worked on layout, logic, and initial integration.
+2. For next week, I’ll start building out the gamification area, focusing on the elements that boost motivation and keep users actively participating.
+3. I didn’t face any obstacles this week, so my progress wasn’t affected.
 </details>
