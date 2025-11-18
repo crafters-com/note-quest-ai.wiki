@@ -624,8 +624,8 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1. I supported one of my teammates in completing a section of the project, helping ensure that part was finalized and aligned with our overall goals.
-2. I plan to begin developing the gamification section, focusing on features that enhance user engagement and motivation.
+1. Last week, we planned and defined the next steps for the project.
+2. I will begin developing the gamification section, focusing on features that enhance user engagement and motivation.
 3. No, I didn’t encounter any problems this week.
 
 </details>
@@ -648,8 +648,7 @@
 <details>
 <summary>Juan Carlos Muñoz Trejos</summary>
 
-1. I supported one of my teammates in completing a section of the project, helping ensure that part was finalized and aligned with our overall goals.
-2. I plan to begin developing the gamification section, focusing on features that enhance user engagement and motivation.
-3. No, I didn’t encounter any problems this week.
-
+1. I implemented the gamification section, integrating the backend with the frontend through the defined endpoints.
+2. Next week, I will continue refining the gamification features to ensure smooth interaction and user engagement.
+3. Yes, the main blocker was the amount of work from my other courses, which limited my availability.
 </details>
