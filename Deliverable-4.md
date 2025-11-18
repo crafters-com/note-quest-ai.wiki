@@ -81,7 +81,7 @@
 
 ## 5. Video
 
-(https://youtu.be/xl9CBEL8SPk?si=vvTYKIBkb5aBGEER)
+[Video](https://youtu.be/xl9CBEL8SPk?si=vvTYKIBkb5aBGEER)
 
 ### Video Structure
 1. **Pitch** (presented by one member) — *1 minute*
