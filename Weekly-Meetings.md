@@ -629,6 +629,7 @@
 3. No, I didn’t encounter any problems this week.
 
 </details>
+<details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
 1. Last week, I worked on the user profile section and made progress on the scoreboard functionality. I focused on getting the structure and basic interactions ready.
@@ -660,6 +661,7 @@
 3. Yes, the main blocker was the amount of work from my other courses, which limited my availability.
 </details>
 
+<details>
 <summary>Paula Andrea Arroyave Acevedo</summary>
 
 1. Over the past week, I spent my time developing the profile module and setting up the core parts of the scoreboard. I mainly worked on layout, logic, and initial integration.
