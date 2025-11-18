@@ -81,9 +81,7 @@
 
 ## 5. Video
 
-Add the link to the video, ensuring access (YouTube, Vimeo).  
-All members must appear at some point in the video.  
-**Length:** Between 4 and 5 minutes.
+(https://youtu.be/xl9CBEL8SPk?si=vvTYKIBkb5aBGEER)
 
 ### Video Structure
 1. **Pitch** (presented by one member) — *1 minute*
